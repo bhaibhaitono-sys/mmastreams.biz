@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMAStreams - Free UFC Streams, MMA Streams & MMABite Alternative</title>
+    <meta name="description" content="MMAStreams - Watch free UFC Streams, MMA Streams, and Boxing live in HD. A trusted MMABite and Reddit UFC Streams alternative. No signup required.">
+    <meta name="keywords" content="MMAStreams, UFC Streams, MMA Streams, MMABite, MamaHD, Reddit UFC Streams, free UFC streams, live MMA, watch UFC online">
+    <meta name="author" content="MMAStreams">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://mmastreams.biz/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MMAStreams">
+    <meta property="og:title" content="MMAStreams - Free UFC Streams, MMA Streams & MMABite Alternative">
+    <meta property="og:description" content="Watch free UFC Streams, MMA Streams, and Boxing live in HD on MMAStreams. A trusted MMABite and Reddit UFC Streams alternative.">
+    <meta property="og:url" content="https://mmastreams.biz/">
+    <meta property="og:image" content="https://mmastreams.biz/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MMAStreams - Free UFC Streams, MMA Streams & MMABite Alternative">
+    <meta name="twitter:description" content="Watch free UFC Streams, MMA Streams, and Boxing live in HD on MMAStreams.">
+    <meta name="twitter:image" content="https://mmastreams.biz/og-image.jpg">
+
+    <!-- Histats Analytics -->
+    <script type="text/javascript">var _Hasync= _Hasync|| [];
+    _Hasync.push(['Histats.start', '1,5067629,4,4,130,70,00010000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+    (function() {
+    var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+    hs.src = ('//s10.histats.com/js15_as.js');
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+    })();</script>
+    <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5067629&101" alt="web log free" border="0"></a></noscript>
+
+    <style>
+        :root {
+            --bg-dark: #0a0a0a;
+            --bg-card: #1a1a1a;
+            --bg-card-hover: #252525;
+            --accent-primary: #d90429;
+            --accent-secondary: #ffb703;
+            --text-primary: #f0f0f0;
+            --text-secondary: #a0a0a0;
+            --border-color: #333;
+            --glow: 0 0 10px rgba(217, 4, 41, 0.5);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding-top: 70px;
+            padding-bottom: 100px;
+        }
+
+        .site-header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            background-color: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--accent-primary);
+            z-index: 1000;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .logo a {
+            font-size: 1.8rem; font-weight: 800;
+            color: var(--text-primary);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: var(--glow);
+        }
+        .logo span { color: var(--accent-primary); }
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover { color: var(--accent-primary); }
+
+        .ad-banner-top {
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            background-color: #111;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        /* --- Compact SEO Intro --- */
+        .seo-intro {
+            max-width: 1400px;
+            margin: 0 auto 25px auto;
+            padding: 18px 22px;
+            background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);
+            border-left: 5px solid var(--accent-primary);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+        .seo-intro h1 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+        .seo-intro h1 span { color: var(--accent-secondary); }
+        .seo-intro p {
+            color: var(--text-secondary);
+            font-size: 0.88rem;
+            line-height: 1.7;
+        }
+        .seo-intro strong { color: var(--text-primary); }
+
+        .main-wrapper {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 0 15px;
+            display: grid;
+            grid-template-columns: 160px 1fr 160px;
+            gap: 20px;
+        }
+
+        .sidebar-ad-left,
+        .sidebar-ad-right {
+            position: sticky;
+            top: 90px;
+            height: fit-content;
+            display: flex;
+            justify-content: center;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--accent-primary);
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .section-title .ufc-highlight { color: var(--accent-secondary); }
+
+        .fights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .fight-card {
+            background-color: var(--bg-card);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            cursor: pointer;
+            border: 1px solid var(--border-color);
+            position: relative;
+        }
+        .fight-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(217, 4, 41, 0.3);
+            border-color: var(--accent-primary);
+        }
+        .fight-card.ufc-event {
+            border: 2px solid var(--accent-secondary);
+            box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
+        }
+        .fight-card.ufc-event::before {
+            content: "UFC EVENT";
+            position: absolute;
+            top: 10px; right: 10px;
+            background-color: var(--accent-primary);
+            color: white;
+            padding: 4px 10px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            border-radius: 5px;
+            z-index: 10;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .fight-thumbnail {
+            position: relative;
+            width: 100%; height: 180px;
+            background-color: #000;
+            overflow: hidden;
+        }
+        .fight-thumbnail img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .fight-card:hover .fight-thumbnail img { transform: scale(1.05); }
+
+        .fight-info { padding: 15px; }
+
+        .league-tag {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .league-tag img { width: 20px; height: 20px; object-fit: contain; }
+        .league-name {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .teams {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .team {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 45%;
+            text-align: center;
+        }
+        .team img {
+            width: 50px; height: 50px;
+            object-fit: contain;
+            margin-bottom: 5px;
+            border-radius: 50%;
+            border: 2px solid var(--border-color);
+            background-color: #222;
+            padding: 2px;
+        }
+        .team-name {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+        }
+        .vs {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--accent-primary);
+        }
+
+        .match-time {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .match-date, .match-hour {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* --- Article Section (flowing paragraphs) --- */
+        .article-section {
+            max-width: 1400px;
+            margin: 50px auto 30px auto;
+            padding: 0 15px;
+        }
+        .article-section h2 {
+            font-size: 1.8rem;
+            color: var(--accent-primary);
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .article-body {
+            background-color: var(--bg-card);
+            padding: 25px 30px;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent-secondary);
+        }
+        .article-body h3 {
+            font-size: 1.05rem;
+            color: var(--accent-secondary);
+            font-weight: 700;
+            margin-top: 18px;
+            margin-bottom: 6px;
+        }
+        .article-body h3:first-child { margin-top: 0; }
+        .article-body p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+        .article-body p:last-child { margin-bottom: 0; }
+        .article-body strong { color: var(--text-primary); }
+
+        .faq-section {
+            max-width: 1400px;
+            margin: 40px auto 60px auto;
+            padding: 0 15px;
+        }
+        .faq-section h2 {
+            font-size: 1.8rem;
+            color: var(--accent-primary);
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .faq-item {
+            background-color: var(--bg-card);
+            margin-bottom: 12px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+        .faq-question {
+            padding: 18px 22px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-primary);
+            transition: background-color 0.3s ease;
+            font-size: 1rem;
+        }
+        .faq-question:hover { background-color: var(--bg-card-hover); }
+        .faq-question .faq-icon {
+            font-size: 1.5rem;
+            color: var(--accent-primary);
+            transition: transform 0.3s ease;
+        }
+        .faq-item.active .faq-icon { transform: rotate(45deg); }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.3s ease;
+            padding: 0 22px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 22px 20px 22px;
+        }
+
+        .sticky-bottom-ad {
+            position: fixed;
+            bottom: 0; left: 0; width: 100%;
+            background-color: #111;
+            border-top: 2px solid var(--accent-primary);
+            z-index: 999;
+            display: flex;
+            justify-content: center;
+            padding: 5px 0;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+        }
+
+        .popup-ad-container {
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2000;
+            background-color: var(--bg-card);
+            border: 2px solid var(--accent-primary);
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.8);
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+        }
+        .popup-ad-close {
+            position: absolute;
+            top: -15px; right: -15px;
+            background-color: var(--accent-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 30px; height: 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+        .popup-ad-close:hover { background-color: #b0021f; }
+
+        .loader {
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+        }
+        .loader::after {
+            content: "";
+            width: 30px; height: 30px;
+            border: 4px solid var(--border-color);
+            border-top: 4px solid var(--accent-primary);
+            border-radius: 50%;
+            margin-left: 15px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        @media (max-width: 1400px) {
+            .main-wrapper { grid-template-columns: 1fr; }
+            .sidebar-ad-left,
+            .sidebar-ad-right { display: none; }
+        }
+
+        @media (max-width: 768px) {
+            .site-header { flex-direction: column; padding: 8px 12px; }
+            .logo a { font-size: 1.3rem; margin-bottom: 4px; }
+            .nav-links a { margin: 0 6px; font-size: 0.8rem; }
+            body { padding-top: 92px; padding-bottom: 90px; }
+            .fights-grid { grid-template-columns: 1fr; gap: 15px; }
+            .section-title { font-size: 1.3rem; }
+            .sticky-bottom-ad { display: none; }
+            .ad-banner-top { display: none; }
+            .seo-intro {
+                margin: 0 10px 18px 10px;
+                padding: 14px 16px;
+                border-left-width: 4px;
+            }
+            .seo-intro h1 { font-size: 1.05rem; margin-bottom: 6px; }
+            .seo-intro p { font-size: 0.78rem; line-height: 1.6; }
+            .article-section,
+            .faq-section { margin-top: 30px; padding: 0 12px; }
+            .article-section h2,
+            .faq-section h2 { font-size: 1.15rem; margin-bottom: 15px; }
+            .article-body { padding: 16px 18px; }
+            .article-body h3 { font-size: 0.9rem; margin-top: 14px; }
+            .article-body p { font-size: 0.78rem; line-height: 1.7; }
+            .faq-question { padding: 14px 16px; font-size: 0.85rem; }
+            .faq-answer { font-size: 0.8rem; }
+            .fight-thumbnail { height: 160px; }
+            .team-name { font-size: 0.8rem; }
+            .match-time { font-size: 0.78rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo"><a href="/">MMA<span>Streams</span></a></div>
+        <nav class="nav-links">
+            <a href="/">Home</a>
+            <a href="#">UFC</a>
+            <a href="#">Boxing</a>
+            <a href="#">Football</a>
+        </nav>
+    </header>
+
+    <!-- Top Ad 728x90 -->
+    <div class="ad-banner-top">
+        <script>
+          atOptions = {
+            'key' : 'e4fc907c51b7b7ddc6be39a123cd6cdd',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://czernik.org/22/e4fc907c51b7b7ddc6be39a123cd6cdd"></script>
+    </div>
+
+    <!-- Compact SEO Intro -->
+    <section class="seo-intro">
+        <h1>MMAStreams – Free <span>UFC Streams</span>, MMA Streams & Reddit UFC Streams Alternative</h1>
+        <p>MMAStreams brings you free <strong>UFC Streams</strong>, <strong>MMA Streams</strong>, and boxing in HD — a cleaner, faster <strong>MMABite</strong> and <strong>Reddit UFC Streams</strong> alternative with daily updates and no signup. Just click and watch every fight night.</p>
+    </section>
+
+    <div class="main-wrapper">
+        <!-- Left Ad 160x600 -->
+        <aside class="sidebar-ad-left">
+            <script>
+              atOptions = {
+                'key' : '30939a2f4883be5558ed77cac2d35efb',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://czernik.org/22/30939a2f4883be5558ed77cac2d35efb"></script>
+        </aside>
+
+        <main>
+            <h2 class="section-title">Live & Upcoming <span class="ufc-highlight">Fights</span></h2>
+            <div id="fights-grid" class="fights-grid">
+                <div class="loader">Loading matches...</div>
+            </div>
+        </main>
+
+        <!-- Right Ad 160x600 -->
+        <aside class="sidebar-ad-right">
+            <script>
+              atOptions = {
+                'key' : '30939a2f4883be5558ed77cac2d35efb',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://czernik.org/22/30939a2f4883be5558ed77cac2d35efb"></script>
+        </aside>
+    </div>
+
+    <!-- Article Section (flowing paragraphs) -->
+    <section class="article-section">
+        <h2>Why MMAStreams Is the Future of Free Fight Streaming</h2>
+        <div class="article-body">
+            <h3>1. The End of Broken Reddit UFC Streams Links</h3>
+            <p>For years, fans relied on Reddit UFC Streams threads to catch the big fights, but those days are over. Threads get deleted, links go dead within minutes, and half the comments are bots pushing spam. MMAStreams replaces all that chaos with a single organized page where every stream is verified and ready to play. No more refreshing comments mid-fight hoping someone drops a working link.</p>
+
+            <h3>2. A Cleaner, Faster MMABite Experience</h3>
+            <p>MMABite has its fans, but the site is often bogged down with redirects and cluttered pages. MMAStreams takes the same broad sports coverage and rebuilds it with speed and clarity in mind. Fight cards are laid out cleanly with team logos, league tags, and start times visible at a glance, so you always know exactly what you're clicking before you commit.</p>
+
+            <h3>3. HD Quality With Every MMA Streams Link</h3>
+            <p>Watching a fight in low resolution is almost as bad as missing it entirely. That's why MMAStreams prioritizes HD streams with multiple backup servers for every major event. If one server buffers or drops, you switch to another instantly and keep watching without losing the momentum of the fight.</p>
+
+            <h3>4. UFC Events Always Front and Center</h3>
+            <p>Most general sports streaming sites bury UFC under football, basketball, and other leagues. MMAStreams was built differently — our sorting system automatically detects any UFC-labeled event and pushes it to the top of the page. Whether it's a stacked pay-per-view or a mid-week Fight Night, the biggest combat sports cards are always the first thing you see.</p>
+
+            <h3>5. No Accounts, No Email, No Hassle</h3>
+            <p>The best streaming experience is one that gets out of your way. MMAStreams has no signup forms, no email verification, and no payment walls. Click a fight card and the stream opens immediately in a clean player. This is how free UFC Streams should work — instant, frictionless, and accessible to every fan.</p>
+
+            <h3>6. A Schedule That Refreshes Throughout the Day</h3>
+            <p>Fight cards change, start times shift, and new events get added. That's why MMAStreams pulls its match data from a live API every time you load the page, ensuring you always see the most current schedule. Refresh 10–15 minutes before a major fight and you'll have the freshest MMA Streams links available anywhere.</p>
+
+            <h3>7. Boxing, NBA, NHL, F1 & Top Football Leagues</h3>
+            <p>While UFC and MMA are the heart of the platform, MMAStreams covers far more. You can stream boxing title fights, NBA games, NHL matchups, NCAA Football, Formula 1 races, and top football leagues including the Premier League, La Liga, Bundesliga, Serie A, Ligue 1, EFL Championship, MLS, and more — all in one place, all free.</p>
+
+            <h3>8. Designed for Mobile, Tablet, and Desktop</h3>
+            <p>Whether you're watching from your couch on a big screen or catching a prelim on your phone during a commute, MMAStreams adapts seamlessly. The responsive design keeps fight cards easy to tap, the player stays in the correct aspect ratio, and page loads remain fast across all devices.</p>
+
+            <h3>9. Backup Servers That Keep You Watching</h3>
+            <p>Every major fight on MMAStreams comes with multiple streaming options. If a server lags during peak traffic, you simply switch to another and continue watching. This redundancy is what separates a reliable platform from the countless one-link sites that collapse under load during big pay-per-view nights.</p>
+
+            <h3>10. A Community That Keeps Coming Back</h3>
+            <p>MMAStreams has grown into a trusted destination for combat sports fans around the world. From casual viewers tuning in for the main event to hardcore followers of every prelim, the community returns every fight night because the platform delivers — fresh links, clean design, and a streaming experience that respects your time.</p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <h2>Frequently Asked Questions About MMAStreams</h2>
+        <div class="faq-item">
+            <div class="faq-question"><span>Are these UFC Streams really free on MMAStreams?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Yes, completely free. There are no subscriptions, no hidden fees, and no account required. Just click a fight card and start streaming instantly.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>Is MMAStreams a good Reddit UFC Streams alternative?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Absolutely. Unlike Reddit threads that are often filled with dead links and spam, we aggregate verified working streams into one clean page — no scrolling through dozens of comments to find a working link.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>How does MMAStreams compare to MMABite or MamaHD?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>We combine the wide sports coverage of MMABite and MamaHD with a cleaner, faster, and more modern interface. Plus, we automatically prioritize UFC events at the top of the page so combat sports fans find their fights instantly.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>Do I need to create an account to watch MMA Streams?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>No. There's no signup, no email verification, and no login. Just browse the fight cards and click the one you want to watch.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>Which sports and leagues are covered on MMAStreams?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>We cover UFC, MMA, Boxing, NBA, NHL, NCAA Football, Formula 1, English Premier League, La Liga, Bundesliga, Serie A, Ligue 1, EFL Championship, Liga Portugal, SPFL, MLS, FA Cup, and Liga MX — with more added regularly.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>Why are UFC fights shown at the top of the page?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>We built MMAStreams specifically for combat sports fans. Our system automatically detects any event labeled "UFC" and pins it to the top, so you always see the biggest fight cards first.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>How often is the fight schedule updated?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Every time you load the page, fresh match data is pulled from our API. We recommend refreshing 10–15 minutes before a major event for the most current links.</p></div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question"><span>What if a stream link isn't working?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Try refreshing the page or opening the link again after a minute. Many events offer multiple server options — you can also try a different card for the same event. Temporarily disabling ad-blockers can also help streams load properly.</p></div>
+        </div>
+    </section>
+
+    <!-- Sticky Bottom Ad 728x90 -->
+    <div class="sticky-bottom-ad">
+        <script>
+          atOptions = {
+            'key' : 'e4fc907c51b7b7ddc6be39a123cd6cdd',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://czernik.org/22/e4fc907c51b7b7ddc6be39a123cd6cdd"></script>
+    </div>
+
+    <!-- Popup 300x250 -->
+    <div id="popup-ad-modal" class="popup-ad-container">
+        <button id="close-popup-ad" class="popup-ad-close">&times;</button>
+        <div id="popup-ad-content">
+            <script>
+              atOptions = {
+                'key' : 'e1f944eced999ec3abe4e7d5a9833ba8',
+                'format' : 'iframe',
+                'height' : 250,
+                'width' : 300,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://czernik.org/22/e1f944eced999ec3abe4e7d5a9833ba8"></script>
+        </div>
+    </div>
+
+    <!-- Popunder -->
+    <script data-cfasync="false" src="https://capitalhospitals.org/1/d3ce03726cb94678b4d08c91a2d46d6c"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const fightsGrid = document.getElementById('fights-grid');
+
+            async function fetchMatches() {
+                try {
+                    const response = await fetch('https://flyembed-panel.pages.dev/flyembed/matches');
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    const data = await response.json();
+                    if (data && data.matches) renderMatches(data.matches);
+                    else fightsGrid.innerHTML = '<div class="loader">No matches found.</div>';
+                } catch (err) {
+                    console.error(err);
+                    fightsGrid.innerHTML = '<div class="loader">Failed to load matches. Try again later.</div>';
+                }
+            }
+
+            function sortMatches(matches) {
+                return matches.sort((a, b) => {
+                    const aUFC = a.league && a.league.toUpperCase().includes('UFC');
+                    const bUFC = b.league && b.league.toUpperCase().includes('UFC');
+                    if (aUFC && !bUFC) return -1;
+                    if (!aUFC && bUFC) return 1;
+                    return 0;
+                });
+            }
+
+            function renderMatches(matches) {
+                fightsGrid.innerHTML = '';
+                sortMatches(matches).forEach(match => {
+                    const isUFC = match.league && match.league.toUpperCase().includes('UFC');
+                    const card = document.createElement('div');
+                    card.className = 'fight-card' + (isUFC ? ' ufc-event' : '');
+
+                    card.addEventListener('click', function() {
+                        window.location.href = 'watch.html?id=' + encodeURIComponent(match.id);
+                    });
+
+                    const dateStr = match.date ? new Date(match.date + 'T00:00:00').toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }) : 'TBD';
+                    const timeStr = match.time || 'TBD';
+
+                    card.innerHTML = `
+                        <div class="fight-thumbnail">
+                            <img src="${match.thumbnail || 'https://via.placeholder.com/300x180?text=Live+Stream'}" alt="${match.teamOne} vs ${match.teamTwo}" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x180?text=Live+Stream';">
+                        </div>
+                        <div class="fight-info">
+                            <div class="league-tag">
+                                <img src="${match.leagueLogo || 'https://via.placeholder.com/20'}" alt="${match.league}" onerror="this.style.display='none'">
+                                <span class="league-name">${match.league || 'Sports'}</span>
+                            </div>
+                            <div class="teams">
+                                <div class="team">
+                                    <img src="${match.teamOneLogo || 'https://via.placeholder.com/50'}" alt="${match.teamOne}" onerror="this.src='https://via.placeholder.com/50?text=VS';">
+                                    <span class="team-name">${match.teamOne || 'TBD'}</span>
+                                </div>
+                                <div class="vs">VS</div>
+                                <div class="team">
+                                    <img src="${match.teamTwoLogo || 'https://via.placeholder.com/50'}" alt="${match.teamTwo}" onerror="this.src='https://via.placeholder.com/50?text=VS';">
+                                    <span class="team-name">${match.teamTwo || 'TBD'}</span>
+                                </div>
+                            </div>
+                            <div class="match-time">
+                                <span class="match-date">📅 ${dateStr}</span>
+                                <span class="match-hour">⏰ ${timeStr}</span>
+                            </div>
+                        </div>
+                    `;
+                    fightsGrid.appendChild(card);
+                });
+            }
+
+            // Popup Ad - show/hide the pre-rendered modal
+            const popupModal = document.getElementById('popup-ad-modal');
+            function showPopupAd() { popupModal.style.display = 'flex'; }
+            document.getElementById('close-popup-ad').addEventListener('click', () => popupModal.style.display = 'none');
+            setTimeout(showPopupAd, Math.floor(Math.random() * 10000) + 5000);
+
+            // FAQ toggle
+            document.querySelectorAll('.faq-question').forEach(q => {
+                q.addEventListener('click', function() {
+                    const item = this.parentElement;
+                    document.querySelectorAll('.faq-item').forEach(i => { if (i !== item) i.classList.remove('active'); });
+                    item.classList.toggle('active');
+                });
+            });
+
+            fetchMatches();
+        });
+    </script>
+
+    <!-- 468x60 Footer Ad -->
+    <div style="display:flex;justify-content:center;padding:30px 0;margin-top:20px;background:#111;">
+        <script>
+          atOptions = {
+            'key' : '387f64497d1441a2cde2ed55c10387cf',
+            'format' : 'iframe',
+            'height' : 60,
+            'width' : 468,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://czernik.org/22/387f64497d1441a2cde2ed55c10387cf"></script>
+    </div>
+</body>
+</html>
